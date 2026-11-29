@@ -31,15 +31,13 @@
   <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,vite,tailwind,nodejs,express,fastapi,postgres,prisma,pytorch,kafka,docker,linux,git,vercel&perline=9" alt="Tech stack" />
 </p>
 
-### 📊 GitHub stats
+### 🐍 My contributions
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=youssef-assad&show_icons=true&hide_border=true&theme=transparent&title_color=ffffff&icon_color=a855f7&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssef-assad&layout=compact&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=youssef-assad&bg_color=00000000&color=c9d1d9&line=a855f7&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/youssef-assad/youssef-assad/output/github-snake-dark.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/youssef-assad/youssef-assad/output/github-snake.svg" />
+  </picture>
 </p>
 
 <div align="center">
